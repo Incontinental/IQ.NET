@@ -29,11 +29,11 @@
 <br>
 
 <!-- CTA BUTTONS -->
-<a href="https://github.com/Incontinental/IQ.NET/releases/download/v1.0.0/IQ.NET.exe">
+<a href="https://github.com/Incontinental/IQ.NET/releases/latest/download/IQ.NET.exe">
   <img src="https://img.shields.io/badge/IQ.NET.exe-DOWNLOAD%20FOR%20WINDOWS-4F8CFF?style=for-the-badge&logo=windows&logoColor=white&labelColor=0B1430" alt="Download for Windows" height="46">
 </a>
 &nbsp;
-<a href="https://github.com/Incontinental/IQ.NET/releases/download/v1.0.0/IQ.NET-android.apk">
+<a href="https://github.com/Incontinental/IQ.NET/releases/latest/download/IQ.NET-android.apk">
   <img src="https://img.shields.io/badge/IQ.NET-android.apk-DOWNLOAD%20FOR%20ANDROID-34D399?style=for-the-badge&logo=android&logoColor=white&labelColor=0B1430" alt="Download for Android" height="46">
 </a>
 &nbsp;
@@ -181,7 +181,7 @@
 </ol>
 
 <p>
-<a href="https://github.com/Incontinental/IQ.NET/releases/download/v1.0.0/IQ.NET.exe"><img src="https://img.shields.io/badge/DOWNLOAD-IQ.NET.exe-4F8CFF?style=for-the-badge&logo=windows&logoColor=white&labelColor=0B1430" alt="Download IQ.NET.exe" height="40"></a>
+<a href="https://github.com/Incontinental/IQ.NET/releases/latest/download/IQ.NET.exe"><img src="https://img.shields.io/badge/DOWNLOAD-IQ.NET.exe-4F8CFF?style=for-the-badge&logo=windows&logoColor=white&labelColor=0B1430" alt="Download IQ.NET.exe" height="40"></a>
 </p>
 
 </td>
@@ -205,7 +205,7 @@
 </ol>
 
 <p>
-<a href="https://github.com/Incontinental/IQ.NET/releases/download/v1.0.0/IQ.NET-android.apk"><img src="https://img.shields.io/badge/DOWNLOAD-IQ.NET--android.apk-34D399?style=for-the-badge&logo=android&logoColor=white&labelColor=0B1430" alt="Download IQ.NET-android.apk" height="40"></a>
+<a href="https://github.com/Incontinental/IQ.NET/releases/latest/download/IQ.NET-android.apk"><img src="https://img.shields.io/badge/DOWNLOAD-IQ.NET--android.apk-34D399?style=for-the-badge&logo=android&logoColor=white&labelColor=0B1430" alt="Download IQ.NET-android.apk" height="40"></a>
 </p>
 
 </td>
