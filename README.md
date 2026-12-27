@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Incontinental/IQ.NET/releases/latest">
-  <img src="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/graphics/feature-graphic-1024x500.png" alt="IQ .NET — اینترنت آزاد، امن و پرسرعت" width="100%">
+  <img src="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/graphics/hero-space.svg" alt="IQ .NET — اینترنت آزاد، امن و پرسرعت" width="100%">
 </a>
 
 <br>
@@ -21,6 +21,7 @@
 <img src="https://img.shields.io/badge/Android-8.0%2B-34D399?style=for-the-badge&logo=android&logoColor=white&labelColor=0B1430" alt="Android">
 </p>
 <p>
+<img src="https://img.shields.io/badge/UI-Liquid%20Glass%202.0-A78BFA?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=0B1430" alt="Liquid Glass 2.0">
 <img src="https://img.shields.io/badge/Engine-sing--box%201.14-A78BFA?style=for-the-badge&labelColor=0B1430" alt="Engine">
 <img src="https://img.shields.io/badge/Protocols-5%20secure-22D3EE?style=for-the-badge&labelColor=0B1430" alt="Protocols">
 <img src="https://img.shields.io/badge/UI-Persian%20%C2%B7%20RTL-FBBF24?style=for-the-badge&labelColor=0B1430" alt="Persian RTL UI">
@@ -43,13 +44,38 @@
 
 <br><br>
 
-<sub>ویدیو یا اسکرین‌شات لازم نیست — همین حالا دانلود کنید، نصب کنید و با یک کلیک وصل شوید.</sub>
+<sub>دانلود کنید، نصب کنید و با یک لمس وصل شوید — بدون روت، بدون گواهی، کاملاً فارسی.</sub>
 
 </div>
 
 <hr>
 
-<div dir="rtl">
+
+
+<h2 align="center">🪐 تازه در نسخه ۱.۱.۱ — Liquid Glass 2.0</h2>
+
+<table align="center">
+<tr>
+<td align="center" width="25%">
+<h3>🪶 سبک روی گوشی ضعیف</h3>
+<p>حالت پیش‌فرض <code>glass-lite</code> هیچ بلور یا فیلتری ندارد؛ شیشه با گرادیان‌های لایه‌ای و رینگ‌های گرادیانی ساخته می‌شود و روی گوشی‌های ضعیف هم روان است.</p>
+</td>
+<td align="center" width="25%">
+<h3>💎 افکت فقط برای دستگاه قوی</h3>
+<p>حالت <code>glass-fx</code> با بلور واقعی روی داک، توست و مودال، فقط روی دستگاه‌های دارای رم ۸ گیگ و ۸ هسته فعال می‌شود.</p>
+</td>
+<td align="center" width="25%">
+<h3>⚡ انیمیشن‌های ارزان</h3>
+<p>فقط <code>transform</code> و <code>opacity</code>؛ رینگ رنگین‌کمانی و هاله‌ی کامپوزیتی جای سایه‌ها و بلور متحرک را گرفتند.</p>
+</td>
+<td align="center" width="25%">
+<h3>📊 نمودار سریع‌تر</h3>
+<p>رسم نمودار فقط در صفحه اصلی، رزولوشن محدود، گرادیان‌های کش‌شده و بدون <code>shadowBlur</code> — به‌همراه تایمر تطبیقی.</p>
+</td>
+</tr>
+</table>
+
+<br>
 
 <h2 align="center">✨ چرا IQ .NET؟</h2>
 
@@ -109,6 +135,20 @@
 
 <hr>
 
+<h2 align="center">🎨 طراحی Liquid Glass 2.0</h2>
+
+<p align="center">
+رابط کاربری تازه با شیشه‌های لایه‌ای، رینگ رنگین‌کمانی دور دکمه اتصال، هاله‌ی نورانی و نمودار ترافیک زنده — الهام‌گرفته از فضا و عمق.
+</p>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/graphics/showcase-3d.png">
+    <img src="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/graphics/showcase-3d.png" alt="نمای سه‌بعدی رابط کاربری IQ .NET" width="86%">
+  </a>
+</p>
+
+<hr>
+
 <h2 align="center">⚙️ معماری اتصال</h2>
 
 <p align="center">
@@ -116,11 +156,11 @@
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/graphics/architecture-1200x430.png">
-    <img src="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/graphics/architecture-1200x430.png" alt="معماری اتصال IQ .NET" width="100%">
+  <a href="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/graphics/architecture-v2.png">
+    <img src="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/graphics/architecture-v2.png" alt="معماری اتصال IQ .NET" width="100%">
   </a>
   <br>
-  <sub>مسیر ترافیک: دستگاه ← VpnService/Wintun ← hev-socks5-tunnel ← sing-box ← سرور انتخاب‌شده ← اینترنت</sub>
+  <sub>مسیر ترافیک: دستگاه ← رابط تونل (VpnService / Wintun) ← hev-socks5-tunnel ← sing-box ← سرور انتخاب‌شده ← اینترنت</sub>
 </p>
 
 <hr>
@@ -140,11 +180,20 @@
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/screenshots/04-iq-cloud.png"><img src="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/screenshots/04-iq-cloud.png" width="240" alt="IQ Cloud"></a>
+  <a href="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/screenshots/05-configs.png"><img src="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/screenshots/05-configs.png" width="240" alt="افزودن کانفیگ"></a>
   <a href="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/screenshots/06-configs-list.png"><img src="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/screenshots/06-configs-list.png" width="240" alt="کانفیگ‌های اختصاصی"></a>
+</p>
+<p align="center">
+  <sub><b>IQ Cloud و اشتراک ویژه</b> &nbsp;·&nbsp; <b>افزودن کانفیگ</b> &nbsp;·&nbsp; <b>کانفیگ‌های اختصاصی</b></sub>
+</p>
+
+<br>
+
+<p align="center">
   <a href="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/screenshots/07-settings.png"><img src="https://raw.githubusercontent.com/Incontinental/IQ.NET/main/screenshots/07-settings.png" width="240" alt="تنظیمات"></a>
 </p>
 <p align="center">
-  <sub><b>IQ Cloud و اشتراک ویژه</b> &nbsp;·&nbsp; <b>کانفیگ‌های اختصاصی</b> &nbsp;·&nbsp; <b>تنظیمات</b></sub>
+  <sub><b>تنظیمات</b></sub>
 </p>
 
 <p align="center"><sub>تصاویر، رندر رابط کاربری واقعی برنامه با داده نمونه هستند.</sub></p>
@@ -213,18 +262,19 @@
 </table>
 
 <details>
-<summary><b>🔑 بررسی سلامت فایل‌ها (SHA-256)</b></summary>
+<summary><b>🔑 بررسی سلامت فایل‌ها (SHA-256) — نسخه ۱.۱.۱</b></summary>
 <br>
 
 ```text
-4d408c0863dbde7f8ce0ca88e7283b409cfc56a35061e9e87a661c7d8da7e1cd  IQ.NET.exe
-3d756d7744b8b81ef985389b55e04815c165047cf7898012ef465803d933fbef  IQ.NET-android.apk
+5a50896d0cdfadb4c9ce800ead1f44425c178bf4757b96f21ea1e482aa7913e0  IQ.NET.exe
+f55012f23bfaa3a10cdb62ea981a9d6fc637139040111edf8d1a20eddf102213  IQ.NET-android.apk
 ```
 
 در ویندوز می‌توانید با دستور زیر هش را بررسی کنید:
 
 ```powershell
 Get-FileHash .\IQ.NET.exe -Algorithm SHA256
+Get-FileHash .\IQ.NET-android.apk -Algorithm SHA256
 ```
 
 </details>
@@ -328,6 +378,18 @@ Get-FileHash .\IQ.NET.exe -Algorithm SHA256
 </details>
 
 <details>
+<summary><b>روی گوشی‌های ضعیف چطور کار می‌کند؟</b></summary>
+<br>
+در نسخه ۱.۱.۱ به بعد، برنامه به‌صورت پیش‌فرض از حالت <code>glass-lite</code> استفاده می‌کند: بدون بلور پس‌زمینه، بدون فیلترهای سنگین و فقط با انیمیشن‌های <code>transform</code>/<code>opacity</code>. روی دستگاه‌های قوی (رم ۸ گیگ به بالا و ۸ هسته یا بیشتر) حالت <code>glass-fx</code> با بلور واقعی روی داک و مودال‌ها به‌صورت خودکار فعال می‌شود.
+</details>
+
+<details>
+<summary><b>آیا نسخه iOS دارد؟</b></summary>
+<br>
+در حال حاضر نسخه iOS منتشر نشده است. کاربران آیفون می‌توانند لینک‌های کانفیگ IQ Cloud (یا کانفیگ اختصاصی خود) را در کلاینت رایگان <b>sing-box</b> از App Store وارد کنند و از همان سرویس استفاده کنند.
+</details>
+
+<details>
 <summary><b>آیا به روت یا نصب گواهی نیاز دارد؟</b></summary>
 <br>
 خیر. در اندروید از <code>VpnService</code> استاندارد سیستم استفاده می‌شود و در ویندوز از درایور <code>Wintun</code>؛ نه روت لازم است و نه گواهی امنیتی.
@@ -391,7 +453,7 @@ VLESS (Reality / TLS / WS / gRPC)، Trojan (TLS / WS / gRPC)، Hysteria2 و VMes
 &nbsp;
 <a href="https://github.com/Incontinental/IQ.NET/issues"><img src="https://img.shields.io/badge/Issues-Report%20a%20Bug-FB7185?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1430" alt="Report issue" height="40"></a>
 &nbsp;
-<a href="https://github.com/Incontinental/IQ.NET/releases"><img src="https://img.shields.io/badge/Releases-All%20Versions-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1430" alt="All releases" height="40"></a>
+<a href="https://github.com/Incontinental/IQ.NET/releases"><img src="https://img.shields.io/badge/Releases-All%20Versions-A78BFA?style=for-the-badge&logo=github&logoColor=white&labelColor=0B1430" alt="All versions" height="40"></a>
 </p>
 
 <sub>
