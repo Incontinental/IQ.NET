@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IQ .NET — اینترنت آزاد، سریع و امن | VPN برای ویندوز و اندروید</title>
+<meta name="description" content="IQ .NET؛ کلاینت VPN فارسی برای ویندوز و اندروید با هستهٔ sing-box و سرورهای اختصاصی IQ Cloud. تست پینگ واقعی، نمایش پرچم و لوکیشن هر سرور، تغییر سرور بدون قطعی و پشتیبانی تلگرامی.">
+<meta name="keywords" content="VPN, وی پی ان, فیلترشکن, IQ NET, IQ Cloud, sing-box, VLESS Reality, Trojan, Hysteria2, VMess, ویندوز, اندروید, اینترنت آزاد">
+<meta name="theme-color" content="#070D24">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="logo-256.png">
+<link rel="apple-touch-icon" href="logo-256.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fa_IR">
+<meta property="og:site_name" content="IQ .NET">
+<meta property="og:title" content="IQ .NET — اینترنت آزاد، سریع و امن">
+<meta property="og:description" content="VPN فارسی برای ویندوز و اندروید با سرورهای اختصاصی IQ Cloud، پینگ واقعی و تغییر سرور بدون قطعی.">
+<meta property="og:image" content="og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IQ .NET — اینترنت آزاد، سریع و امن">
+<meta name="twitter:description" content="VPN فارسی برای ویندوز و اندروید با سرورهای اختصاصی IQ Cloud، پینگ واقعی و تغییر سرور بدون قطعی.">
+<meta name="twitter:image" content="og-1200x630.png">
+<style>
+@font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-Regular.ttf") format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-SemiBold.ttf") format("truetype");font-weight:600;font-display:swap}
+@font-face{font-family:"Vazirmatn";src:url("fonts/Vazirmatn-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+:root{
+  --bg:#050918; --bg2:#070D24; --ink:#eef2ff; --muted:#a3b0d0; --soft:#c9d4f2;
+  --cyan:#22d3ee; --blue:#3b82f6; --violet:#a855f7; --pink:#e879f9; --mint:#34d399;
+  --glass:rgba(17,27,60,.58); --glass2:rgba(12,20,46,.72); --line:rgba(150,180,255,.15); --line2:rgba(150,180,255,.28);
+  --radius:22px; --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Vazirmatn","Segoe UI",Tahoma,sans-serif;line-height:1.9;font-size:16px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+  radial-gradient(900px 620px at 12% -5%,rgba(34,211,238,.20),transparent 62%),
+  radial-gradient(820px 620px at 92% 12%,rgba(168,85,247,.20),transparent 62%),
+  radial-gradient(900px 700px at 50% 108%,rgba(59,130,246,.22),transparent 60%),
+  linear-gradient(180deg,#050918 0%,#070d24 45%,#0a0a26 100%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;background-image:linear-gradient(rgba(140,170,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(140,170,255,.05) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 78%)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(var(--maxw),100% - 40px);margin-inline:auto}
+.grad{background:linear-gradient(90deg,var(--cyan),#60a5fa 45%,var(--violet) 80%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* header */
+header.top{position:sticky;top:0;z-index:50;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:rgba(5,9,24,.62);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:70px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:.3px;direction:ltr}
+.brand img{width:38px;height:38px;border-radius:11px;box-shadow:0 0 22px rgba(96,165,250,.45)}
+.brand small{display:block;font-size:10.5px;font-weight:400;color:var(--muted);letter-spacing:0;line-height:1.3;direction:rtl}
+.nav nav{display:flex;gap:6px;margin-inline-start:14px}
+.nav nav a{padding:8px 13px;border-radius:12px;color:var(--soft);font-size:14.5px;transition:.2s}
+.nav nav a:hover{background:rgba(120,150,255,.12);color:#fff}
+.nav .cta{margin-inline-start:auto}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 24px;border-radius:16px;font-weight:600;font-size:15.5px;font-family:inherit;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.primary{color:#04101f;background:linear-gradient(135deg,#7df3ff 0%,#38bdf8 38%,#818cf8 72%,#c084fc 100%);box-shadow:0 10px 34px rgba(80,155,255,.38),inset 0 1px 0 rgba(255,255,255,.55)}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 16px 42px rgba(80,155,255,.5)}
+.btn.ghost{color:var(--ink);background:rgba(20,32,70,.55);border-color:var(--line2);backdrop-filter:blur(12px)}
+.btn.ghost:hover{background:rgba(40,60,120,.55);transform:translateY(-2px)}
+.btn.sm{padding:9px 18px;border-radius:13px;font-size:14px}
+/* hero */
+.hero{padding:64px 0 34px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border-radius:999px;background:rgba(34,211,238,.10);border:1px solid rgba(34,211,238,.32);color:#a5f3fc;font-size:13.5px;margin-bottom:20px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint);font-style:normal}
+h1{font-size:clamp(34px,5vw,60px);line-height:1.32;margin:0 0 18px;font-weight:700;letter-spacing:-.4px}
+.lead{font-size:clamp(15.5px,1.5vw,18px);color:var(--soft);margin:0 0 28px;max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:24px;color:var(--muted);font-size:13.5px}
+.trust span{display:inline-flex;align-items:center;gap:7px}
+.trust b{color:#cfe0ff;font-weight:600;direction:ltr;unicode-bidi:isolate}
+.dot{width:6px;height:6px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan)}
+/* device mock */
+.device{position:relative;padding:0 6px}
+.device::before{content:"";position:absolute;inset:8% 4%;border-radius:40px;background:linear-gradient(135deg,rgba(34,211,238,.35),rgba(168,85,247,.35));filter:blur(46px);opacity:.55;z-index:0}
+.frame{position:relative;z-index:1;border-radius:20px;background:linear-gradient(180deg,rgba(24,36,78,.82),rgba(10,17,42,.9));border:1px solid var(--line2);box-shadow:0 30px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.14);overflow:hidden;transform:perspective(1400px) rotateY(-4deg) rotateX(1.5deg)}
+.frame-bar{display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid var(--line);direction:ltr;background:rgba(8,14,36,.6)}
+.frame-bar i{width:10px;height:10px;border-radius:50%;background:#334155;display:block}
+.frame-bar i:nth-child(1){background:#f87171}.frame-bar i:nth-child(2){background:#fbbf24}.frame-bar i:nth-child(3){background:#34d399}
+.frame-bar span{margin-left:auto;margin-right:auto;font-size:11.5px;color:var(--muted);letter-spacing:.4px}
+.frame img{width:100%;height:auto}
+.float{position:absolute;z-index:2;display:flex;align-items:center;gap:9px;padding:10px 15px;border-radius:15px;background:rgba(11,20,48,.82);border:1px solid var(--line2);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 14px 36px rgba(0,0,0,.45);font-size:13px;font-weight:600;white-space:nowrap}
+.float small{display:block;font-weight:400;color:var(--muted);font-size:11px;line-height:1.4}
+.float .ic{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;flex:none}
+.float.f1{top:22px;right:-14px;animation:bob 5.5s ease-in-out infinite}
+.float.f2{bottom:34px;left:-16px;animation:bob 6.5s ease-in-out .8s infinite}
+.float.f1 .ic{background:rgba(52,211,153,.16);color:#6ee7b7}
+.float.f2 .ic{background:rgba(168,85,247,.18);color:#d8b4fe}
+.float svg{width:17px;height:17px}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+/* stats */
+.stats{margin:34px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{padding:20px 18px;border-radius:20px;background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px);text-align:center}
+.stat b{display:block;font-size:clamp(22px,2.6vw,30px);font-weight:700;line-height:1.3}
+.stat span{color:var(--muted);font-size:13.5px}
+/* sections */
+section{padding:74px 0 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 38px}
+.kicker{display:inline-block;padding:5px 14px;border-radius:999px;font-size:12.5px;color:#a5b4fc;background:rgba(99,102,241,.12);border:1px solid rgba(129,140,248,.28);margin-bottom:12px}
+h2{font-size:clamp(26px,3.4vw,40px);line-height:1.4;margin:0 0 12px;font-weight:700}
+.sec-head p{color:var(--muted);margin:0;font-size:15.5px}
+/* features */
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{position:relative;padding:26px 24px;border-radius:var(--radius);background:linear-gradient(160deg,rgba(24,37,80,.62),rgba(11,18,44,.62));border:1px solid var(--line);backdrop-filter:blur(14px);transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,rgba(160,200,255,.5),transparent);opacity:.6}
+.card:hover{transform:translateY(-4px);border-color:rgba(125,211,252,.35);box-shadow:0 18px 46px rgba(8,15,48,.6)}
+.card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;background:linear-gradient(140deg,rgba(34,211,238,.18),rgba(168,85,247,.18));border:1px solid rgba(140,180,255,.25);color:#9be7ff}
+.card .ic svg{width:23px;height:23px}
+.card h3{margin:0 0 8px;font-size:18px;font-weight:700}
+.card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.95}
+/* servers */
+.loc-grid{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:900px;margin:0 auto}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:9px 17px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-size:14.5px;font-weight:600;backdrop-filter:blur(10px)}
+.chip small{font-weight:400;color:var(--muted);font-size:12.5px}
+.note{text-align:center;color:var(--muted);font-size:13.5px;margin:20px auto 0;max-width:70ch}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:st}
+.step{position:relative;padding:28px 22px 24px;border-radius:var(--radius);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(14px)}
+.step::before{counter-increment:st;content:counter(st);position:absolute;top:-17px;inset-inline-start:22px;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:17px;color:#04101f;background:linear-gradient(135deg,#7df3ff,#818cf8 60%,#c084fc);box-shadow:0 8px 22px rgba(96,165,250,.4)}
+.step h3{margin:10px 0 7px;font-size:17px}
+.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.95}
+.step a{color:#a5f3fc;direction:ltr;unicode-bidi:isolate;font-weight:600}
+/* pricing */
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,430px));gap:18px;justify-content:center}
+.plan{position:relative;padding:30px 28px;border-radius:26px;background:linear-gradient(170deg,rgba(24,38,84,.7),rgba(10,17,42,.75));border:1px solid var(--line);backdrop-filter:blur(16px);display:flex;flex-direction:column}
+.plan.hot{border-color:rgba(125,211,252,.5);box-shadow:0 24px 70px rgba(37,99,235,.28),inset 0 1px 0 rgba(255,255,255,.12)}
+.plan.hot::before{content:"";position:absolute;inset:-1px;border-radius:26px;padding:1px;background:linear-gradient(140deg,rgba(34,211,238,.7),rgba(129,140,248,.25) 45%,rgba(232,121,249,.6));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.badge{position:absolute;top:-14px;inset-inline-start:26px;padding:5px 15px;border-radius:999px;font-size:12.5px;font-weight:700;color:#04101f;background:linear-gradient(135deg,#7df3ff,#c084fc)}
+.plan h3{margin:0 0 4px;font-size:19px}
+.plan .sub{color:var(--muted);font-size:13.5px;margin-bottom:18px}
+.price{display:flex;align-items:baseline;gap:8px;margin-bottom:6px}
+.price b{font-size:clamp(30px,3.4vw,40px);font-weight:700;line-height:1.3}
+.price span{color:var(--muted);font-size:14px}
+.plan ul{list-style:none;padding:0;margin:16px 0 24px;display:grid;gap:9px;color:var(--soft);font-size:14.5px}
+.plan li{display:flex;align-items:flex-start;gap:9px}
+.plan li svg{width:18px;height:18px;flex:none;margin-top:4px;color:var(--mint)}
+.plan .btn{margin-top:auto;width:100%}
+.tax-note{text-align:center;color:var(--muted);font-size:13px;margin-top:20px}
+/* faq */
+.faq{max-width:820px;margin-inline:auto;display:grid;gap:12px}
+details{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:0 22px;backdrop-filter:blur(12px);transition:border-color .2s}
+details[open]{border-color:rgba(125,211,252,.35)}
+summary{cursor:pointer;list-style:none;padding:18px 0;font-weight:600;font-size:15.5px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";width:28px;height:28px;flex:none;border-radius:9px;display:grid;place-items:center;background:rgba(99,102,241,.16);color:#c7d2fe;font-size:19px;line-height:1;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 0 18px;color:var(--muted);font-size:14.5px;line-height:2}
+details a{color:#a5f3fc;direction:ltr;unicode-bidi:isolate}
+/* cta band */
+.cta-band{position:relative;margin-top:76px;padding:48px 34px;border-radius:30px;text-align:center;overflow:hidden;background:linear-gradient(140deg,rgba(21,38,92,.85),rgba(34,18,80,.85));border:1px solid var(--line2);box-shadow:0 30px 80px rgba(8,15,48,.55)}
+.cta-band::before{content:"";position:absolute;inset:-40% -10% auto;height:120%;background:radial-gradient(ellipse at 50% 0%,rgba(34,211,238,.28),transparent 60%),radial-gradient(ellipse at 85% 100%,rgba(168,85,247,.3),transparent 55%);pointer-events:none}
+.cta-band h2{position:relative}
+.cta-band p{position:relative;color:var(--soft);margin:0 auto 24px;max-width:56ch;font-size:15.5px}
+.cta-band .hero-cta{position:relative;justify-content:center}
+/* footer */
+footer{margin-top:74px;padding:34px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;justify-content:space-between}
+.foot .brand{font-size:17px}
+.foot .brand img{width:32px;height:32px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot nav a{color:var(--soft);transition:.2s}
+.foot nav a:hover{color:#fff}
+.copy{width:100%;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;padding-top:18px;margin-top:6px;border-top:1px dashed var(--line)}
+.copy a{direction:ltr;unicode-bidi:isolate;color:#a5f3fc}
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.float{animation:none}html{scroll-behavior:auto}}
+/* responsive */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .frame{transform:none}
+  .float.f1{right:6px;top:12px}.float.f2{left:6px;bottom:18px}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:34px}
+  .nav nav{display:none}
+}
+@media (max-width:640px){
+  body{font-size:15px}
+  .wrap{width:min(var(--maxw),100% - 28px)}
+  .hero{padding-top:36px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;row-gap:34px}
+  .plans{grid-template-columns:1fr}
+  .float{font-size:11.5px;padding:8px 11px;gap:7px}
+  .float .ic{width:26px;height:26px;border-radius:8px}
+  .float small{font-size:10px}
+  .float.f1{display:none}
+  .float.f2{bottom:-18px;left:8px}
+  .hero-cta .btn{flex:1 1 100%}
+  .nav{height:62px}
+  .nav .cta .btn{padding:9px 14px;font-size:13px}
+  .cta-band{padding:36px 20px;border-radius:24px}
+  .card,.plan{padding:22px 20px}
+  section{padding-top:56px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="IQ .NET">
+      <img src="logo-256.png" alt="لوگوی IQ .NET" width="38" height="38">
+      <span>IQ .NET<small>اینترنت آزاد، امن و پرسرعت</small></span>
+    </a>
+    <nav aria-label="منوی اصلی">
+      <a href="#features">امکانات</a>
+      <a href="#servers">سرورها</a>
+      <a href="#plans">پلن‌ها</a>
+      <a href="#faq">سؤالات</a>
+    </nav>
+    <div class="cta">
+      <a class="btn primary sm" href="https://t.me/iqnetstbot" target="_blank" rel="noopener">شروع از ربات تلگرام</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding-top:56px">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="pill"><i></i> نسخهٔ جدید — لیست هوشمند سرورها با پینگ واقعی</span>
+          <h1>اینترنت آزاد، <span class="grad">سریع و امن</span><br>با IQ .NET</h1>
+          <p class="lead">کلاینت VPN فارسی برای ویندوز و اندروید با هستهٔ <b>sing-box</b>؛ سرورهای اختصاصی <b>IQ Cloud</b> با پرچم، کشور و شهر روی هر سرور، تست پینگ واقعی و تغییر سرور در همان لحظه — بدون شلوغی و بدون تنظیمات پیچیده.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="https://t.me/iqnetstbot" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4 3 11l6 2 2 6 3-4 5 4 2-15Z"/></svg>
+              دریافت اشتراک از ربات تلگرام
+            </a>
+            <a class="btn ghost" href="https://github.com/Incontinental/IQ.NET/releases/latest" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16"/></svg>
+              دانلود اپ (ویندوز و اندروید)
+            </a>
+          </div>
+          <div class="trust">
+            <span><i class="dot"></i> پشتیبانی تلگرام: <b>@in_continental</b></span>
+            <span><i class="dot"></i> ساخته‌شده توسط <b>IQ SERVICES</b></span>
+            <span><i class="dot"></i> رابط کاملاً فارسی و راست‌به‌چپ</span>
+          </div>
+        </div>
+        <div class="device">
+          <div class="float f1">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
+            <span>پینگ واقعی<small>اندازه‌گیری از طریق اتصال واقعی</small></span>
+          </div>
+          <div class="float f2">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <span>۹۷ سرور IQ Cloud<small>اروپا و آمریکا، با لوکیشن</small></span>
+          </div>
+          <div class="frame">
+            <div class="frame-bar"><i></i><i></i><i></i><span>IQ .NET — Windows</span></div>
+            <img src="app-servers.png" width="1180" height="770" alt="نمایی از لیست سرورهای اپ IQ .NET در ویندوز: پرچم، کشور، شهر، پروتکل و پینگ هر سرور" loading="lazy">
+          </div>
+        </div>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat"><b class="grad">۹۷</b><span>سرور اختصاصی IQ Cloud</span></div>
+        <div class="stat"><b class="grad">۴۴۹</b><span>سرور داخلی همراه اپ</span></div>
+        <div class="stat"><b class="grad">۵</b><span>پروتکل امن مدرن</span></div>
+        <div class="stat"><b class="grad">۲</b><span>پلتفرم: ویندوز و اندروید</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">چرا IQ .NET؟</span>
+        <h2>ساده برای استفاده، <span class="grad">جدی برای سرعت</span></h2>
+        <p>همه‌چیز طوری طراحی شده که بدون دانش فنی، در چند ثانیه وصل شوی و وقتی سرعت افت کرد، بهترین سرور را جلوی چشمت ببینی.</p>
+      </div>
+      <div class="features">
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>سرورهای اختصاصی IQ Cloud</h3>
+          <p>سرورهای پرسرعت اروپا و آمریکا با نام و لوکیشن مشخص روی هر سرور: فرانسه، آلمان، هلند، سوئد، انگلیس، ایرلند، بلغارستان، آلبانی، آمریکا و بیشتر.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18c2-4 4-4 6 0s4 4 6 0 4-4 4 0"/><path d="M4 11c2-4 4-4 6 0s4 4 6 0 4-4 4 0"/><path d="M4 4c2-4 4-4 6 0s4 4 6 0 4-4 4 0" opacity=".55"/></svg></div>
+          <h3>تست پینگ واقعی، لیست تمیز</h3>
+          <p>پینگ هر سرور از طریق اتصال واقعی اندازه‌گیری می‌شود و لیست فقط سرورهای دارای پینگ را نشان می‌دهد؛ خبری از سرورهای خراب و شلوغی نیست.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h11m0 0-3-3m3 3-3 3"/><path d="M20 17H9m0 0 3-3m-3 3 3 3"/></svg></div>
+          <h3>تغییر سرور در همان لحظه</h3>
+          <p>وسط کار سرور را عوض کن؛ اتصال بدون بستن و وصل کردن دوباره روی سرور جدید ادامه پیدا می‌کند. سریع‌ترین سرور هم با یک کلیک انتخاب می‌شود.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5.2 3.4 8.4 8 10 4.6-1.6 8-4.8 8-10V5l-8-3Z"/><path d="M12 8v4m0 3h.01"/></svg></div>
+          <h3>هستهٔ قدرتمند sing-box</h3>
+          <p>پشتیبانی از VLESS Reality، VLESS، Trojan، Hysteria2 و VMess با هستهٔ رسمی sing-box؛ رمزنگاری مدرن و پایداری بالا برای استفادهٔ روزمره.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8m-4-4v4"/><path d="M8 8h3m-3 3h6" opacity=".6"/></svg></div>
+          <h3>ویندوز و اندروید</h3>
+          <p>روی ویندوز ۱۰/۱۱ (۶۴ بیتی) با پروکسی سیستم یا تونل کامل، و روی اندروید ۸ به بالا با تونل VpnService؛ رابط فارسی و طراحی شیشه‌ای مدرن.</p>
+        </article>
+        <article class="card reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 8.9 8.9 0 0 1-3.9-.9L3 20l1.2-5A8.2 8.2 0 0 1 3.5 11 8.4 8.4 0 0 1 12 2.7a8.4 8.4 0 0 1 9 8.8Z"/><path d="M8.5 11h.01M12 11h.01M15.5 11h.01"/></svg></div>
+          <h3>فروش و پشتیبانی تلگرامی</h3>
+          <p>خرید اشتراک از ربات <b>@iqnetstbot</b>، تحویل کد فعال‌سازی و پشتیبانی مستقیم انسانی در تلگرام با <b>@in_continental</b>.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="servers">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">IQ Cloud</span>
+        <h2>سرورها با <span class="grad">پرچم، کشور و شهر</span> روی هر نود</h2>
+        <p>دیگر لازم نیست حدس بزنی کدام سرور کجاست؛ روی هر سرور می‌بینی از کدام کشور و شهر خارج می‌شوی و پینگ واقعی‌اش چقدر است.</p>
+      </div>
+      <div class="loc-grid reveal">
+        <span class="chip">🇫🇷 فرانسه <small>Gravelines</small></span>
+        <span class="chip">🇩🇪 آلمان <small>Frankfurt</small></span>
+        <span class="chip">🇳🇱 هلند <small>Amsterdam</small></span>
+        <span class="chip">🇸🇪 سوئد <small>Stockholm</small></span>
+        <span class="chip">🇬🇧 انگلیس <small>London</small></span>
+        <span class="chip">🇮🇪 ایرلند <small>Dublin</small></span>
+        <span class="chip">🇧🇬 بلغارستان <small>Sofia</small></span>
+        <span class="chip">🇦🇱 آلبانی <small>Tirana</small></span>
+        <span class="chip">🇺🇸 آمریکا <small>New York</small></span>
+        <span class="chip">🇪🇪 استونی <small>Tallinn</small></span>
+        <span class="chip">🇷🇺 روسیه <small>St. Petersburg</small></span>
+        <span class="chip">☁️ Cloudflare WARP <small>لوکیشن متغیر</small></span>
+      </div>
+      <p class="note reveal">۹۷ سرور در IQ Cloud (در مجموع ۹۹ لینک) در کنار ۴۴۹ سرور داخلی اپ؛ سرورهایی که پشت Cloudflare هستند با برچسب CDN یا WARP مشخص شده‌اند تا بدانی لوکیشن ثابتی ندارند.</p>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">راه‌اندازی</span>
+        <h2>از خرید تا اتصال، در <span class="grad">چهار قدم ساده</span></h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><h3>ورود به ربات</h3><p>در تلگرام ربات <a href="https://t.me/iqnetstbot" target="_blank" rel="noopener">@iqnetstbot</a> را باز کن و دکمهٔ «شروع» را بزن.</p></div>
+        <div class="step reveal"><h3>انتخاب پلن و پرداخت</h3><p>پلن را انتخاب کن و مبلغ را طبق راهنمای ربات واریز کن؛ رسید پرداخت را همان‌جا ارسال کن. جزئیات و روش پرداخت در ربات نمایش داده می‌شود.</p></div>
+        <div class="step reveal"><h3>دریافت کد فعال‌سازی</h3><p>پس از تأیید پرداخت، کد فعال‌سازی را از ربات دریافت کن و در اپ، بخش «اشتراک ویژه»، وارد کن.</p></div>
+        <div class="step reveal"><h3>نصب اپ و اتصال</h3><p>نسخهٔ ویندوز یا اندروید را نصب کن، سریع‌ترین سرور را انتخاب کن و وصل شو.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">پلن‌ها</span>
+        <h2>اشتراک <span class="grad">IQ Cloud</span></h2>
+        <p>دسترسی به سرورهای اختصاصی IQ Cloud با پینگ واقعی و لوکیشن مشخص. خرید فقط از ربات رسمی انجام می‌شود.</p>
+      </div>
+      <div class="plans">
+        <article class="plan reveal">
+          <h3>اشتراک یک‌ماهه IQ Cloud</h3>
+          <div class="sub">۳۰ روز دسترسی به سرورهای اختصاصی</div>
+          <div class="price"><b>۲۰۰٬۰۰۰</b><span>تومان</span></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg> دسترسی ۳۰ روزه به سرورهای IQ Cloud</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg> تحویل کد فعال‌سازی در تلگرام</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg> استفاده روی ویندوز و اندروید</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg> پشتیبانی تلگرامی</li>
+          </ul>
+          <a class="btn ghost" href="https://t.me/iqnetstbot" target="_blank" rel="noopener">خرید از ربات تلگرام</a>
+        </article>
+        <article class="plan hot reveal">
+          <span class="badge">به‌صرفه‌ترین</span>
+          <h3>اشتراک سه‌ماهه IQ Cloud</h3>
+          <div class="sub">۹۰ روز دسترسی با تخفیف ویژه</div>
+          <div class="price"><b>۴۹۹٬۰۰۰</b><span>تومان</span></div>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg> دسترسی ۹۰ روزه به سرورهای IQ Cloud</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg> ۱۰۱٬۰۰۰ تومان ارزان‌تر از سه خرید ماهانه</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg> تحویل کد فعال‌سازی در تلگرام</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg> پشتیبانی تلگرامی</li>
+          </ul>
+          <a class="btn primary" href="https://t.me/iqnetstbot" target="_blank" rel="noopener">خرید از ربات تلگرام</a>
+        </article>
+      </div>
+      <p class="tax-note">قیمت‌ها به تومان است. جزئیات کامل هر پلن (از جمله شرایط و حجم) در ربات تلگرام نمایش داده می‌شود. خرید و پرداخت فقط از طریق ربات رسمی <b style="direction:ltr;unicode-bidi:isolate">@iqnetstbot</b> انجام می‌شود.</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">سؤالات پرتکرار</span>
+        <h2>هر چیزی که قبل از شروع <span class="grad">خوب است بدانی</span></h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>اپ روی چه دستگاه‌هایی اجرا می‌شود؟</summary>
+          <p>روی ویندوز ۱۰/۱۱ (۶۴ بیتی) و اندروید ۸ به بالا. فایل نصبی ویندوز یک فایل اجرایی مستقل است و نیازی به نصب چیز دیگری ندارد.</p>
+        </details>
+        <details>
+          <summary>چرا بعضی سرورها در لیست اپ نیستند؟</summary>
+          <p>اپ فقط سرورهایی را نشان می‌دهد که پینگ واقعی‌شان اندازه‌گیری شده (به‌علاوهٔ سروری که همین حالا انتخاب کرده‌ای) تا لیست خلوت و کاربردی بماند. با دکمهٔ به‌روزرسانی، تست پینگ دوباره انجام می‌شود.</p>
+        </details>
+        <details>
+          <summary>پینگ نمایش‌داده‌شده واقعی است؟</summary>
+          <p>بله؛ پینگ از طریق اتصال واقعی به هر سرور اندازه‌گیری می‌شود، نه با پینگ سادهٔ شبکه. عددی که می‌بینی با شرایط لحظه‌ای اپراتور و اینترنت تو تغییر می‌کند.</p>
+        </details>
+        <details>
+          <summary>چطور اشتراک بخرم و فعال کنم؟</summary>
+          <p>وارد ربات <a href="https://t.me/iqnetstbot" target="_blank" rel="noopener">@iqnetstbot</a> شو، پلن را انتخاب و پرداخت را انجام بده. بعد از تأیید، کد فعال‌سازی را دریافت کن و در اپ بخش «اشتراک ویژه» وارد کن.</p>
+        </details>
+        <details>
+          <summary>دانلود اپ هزینه دارد؟</summary>
+          <p>دانلود و نصب اپ آزاد است و سرورهای داخلی همراه آن در دسترس‌اند. دسترسی به سرورهای اختصاصی IQ Cloud با اشتراک فعال می‌شود؛ جزئیات در ربات تلگرام است.</p>
+        </details>
+        <details>
+          <summary>پشتیبانی از کجا بگیرم؟</summary>
+          <p>در تلگرام به <a href="https://t.me/in_continental" target="_blank" rel="noopener">@in_continental</a> پیام بده. برای خرید هم ربات رسمی <a href="https://t.me/iqnetstbot" target="_blank" rel="noopener">@iqnetstbot</a> در دسترس است.</p>
+        </details>
+      </div>
+
+      <div class="cta-band reveal">
+        <h2>آماده‌ای <span class="grad">بدون دردسر</span> وصل شوی؟</h2>
+        <p>همین حالا ربات تلگرام را باز کن، یا نسخهٔ ویندوز و اندروید را دانلود کن و خودت تفاوت سرورهای اختصاصی IQ Cloud را ببین.</p>
+        <div class="hero-cta">
+          <a class="btn primary" href="https://t.me/iqnetstbot" target="_blank" rel="noopener">شروع در ربات تلگرام</a>
+          <a class="btn ghost" href="https://github.com/Incontinental/IQ.NET/releases/latest" target="_blank" rel="noopener">دانلود اپ</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="#top" aria-label="IQ .NET">
+        <img src="logo-256.png" alt="لوگوی IQ .NET" width="32" height="32">
+        <span>IQ .NET<small>ساخته‌شده توسط IQ SERVICES</small></span>
+      </a>
+      <nav aria-label="پیوندها">
+        <a href="https://t.me/iqnetstbot" target="_blank" rel="noopener">ربات تلگرام</a>
+        <a href="https://t.me/in_continental" target="_blank" rel="noopener">پشتیبانی</a>
+        <a href="https://github.com/Incontinental/IQ.NET/releases/latest" target="_blank" rel="noopener">دانلود نسخه‌ها</a>
+        <a href="#plans">پلن‌ها</a>
+        <a href="#faq">سؤالات</a>
+      </nav>
+    </div>
+    <div class="copy">
+      <span>© <span id="yr">۱۴۰۴</span> IQ .NET — اینترنت آزاد، امن و پرسرعت.</span>
+      <span>خرید و پشتیبانی: <a href="https://t.me/iqnetstbot" target="_blank" rel="noopener">@iqnetstbot</a> · <a href="https://t.me/in_continental" target="_blank" rel="noopener">@in_continental</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (var i = 0; i < els.length; i++) els[i].classList.add('in');
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    els.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
